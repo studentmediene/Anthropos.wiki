@@ -1,4 +1,4 @@
-**Front-end**
+**Front-end** \n
 Languages: Javascript, html, css. 
 Framework: AngularJS and Twitter Bootstrap. 
 Every page is switched to by ng-views, with the index.jps as a  "universal" banner. I.e. shows up on every page (except for login-screen, which is a standalone display-page).
