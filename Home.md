@@ -1,7 +1,8 @@
 # Front-end
-**Languages**: _Javascript, html, css. _
+**Languages**: 
+            _Javascript, html_ and _css._
 
-**Framework**: _AngularJS and Twitter Bootstrap._ 
+**Framework**: _AngularJS_ and _Twitter Bootstrap._ 
 
 Every page is switched to by ng-views, with the _index.jps_ as a  "universal" banner. I.e. shows up on every page (except for login-screen, which is a standalone display-page).
 
