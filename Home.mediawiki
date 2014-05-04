@@ -1,6 +1,9 @@
-**Front-end** \n
+**Front-end**
+
 Languages: Javascript, html, css. 
+
 Framework: AngularJS and Twitter Bootstrap. 
+
 Every page is switched to by ng-views, with the index.jps as a  "universal" banner. I.e. shows up on every page (except for login-screen, which is a standalone display-page).
 Every view has its own javascript controller, which in turn is distributed through app.js. 
 Main form of communication between front-end and back-end is JSON. 
